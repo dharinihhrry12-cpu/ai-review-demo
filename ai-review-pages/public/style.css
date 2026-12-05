@@ -1,0 +1,4 @@
+body { font-family: sans-serif; max-width: 400px; margin: 40px auto; padding: 0 16px; }
+form { display: flex; gap: 8px; }       /* input and button side by side */
+input { flex: 1; padding: 8px; }        /* input takes the remaining space */
+li { cursor: pointer; padding: 6px 0; } /* looks clickable */
